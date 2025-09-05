@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Env/IDE/OS
+.venv/
+env/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Project-specific (artifacts lên Zenodo, không commit)
+data/
+outputs/
+manifests/
+# Giữ ảnh minh hoạ nhỏ nếu có
+!img/

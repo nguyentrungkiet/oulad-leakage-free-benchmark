@@ -1,0 +1,67 @@
+{
+  "format": "lomo_cv",
+  "description": "Leave-One-Module-Out Cross-Validation for temporal leakage prevention",
+  "n_folds": 4,
+  "folds": [
+    {
+      "fold": 1,
+      "test_module": "FFF_2014J",
+      "train": [
+        "BBB_2013J", "BBB_2014J", "CCC_2014J", "DDD_2013J", "DDD_2014J", 
+        "EEE_2013J", "EEE_2014J", "FFF_2013J", "GGG_2013J", "GGG_2014J"
+      ],
+      "validation": [
+        "AAA_2013J", "BBB_2013B", "BBB_2014B", "CCC_2014B", "DDD_2013B", 
+        "DDD_2014B", "EEE_2014B", "FFF_2013B", "FFF_2014B", "GGG_2014B"
+      ],
+      "test": ["FFF_2014J"]
+    },
+    {
+      "fold": 2,
+      "test_module": "FFF_2013J",
+      "train": [
+        "BBB_2013J", "BBB_2014J", "CCC_2014J", "DDD_2013J", "DDD_2014J", 
+        "EEE_2013J", "EEE_2014J", "FFF_2014J", "GGG_2013J", "GGG_2014J"
+      ],
+      "validation": [
+        "AAA_2013J", "BBB_2013B", "BBB_2014B", "CCC_2014B", "DDD_2013B", 
+        "DDD_2014B", "EEE_2014B", "FFF_2013B", "FFF_2014B", "GGG_2014B"
+      ],
+      "test": ["FFF_2013J"]
+    },
+    {
+      "fold": 3,
+      "test_module": "CCC_2014J",
+      "train": [
+        "BBB_2013J", "BBB_2014J", "DDD_2013J", "DDD_2014J", "EEE_2013J", 
+        "EEE_2014J", "FFF_2013J", "FFF_2014J", "GGG_2013J", "GGG_2014J"
+      ],
+      "validation": [
+        "AAA_2013J", "BBB_2013B", "BBB_2014B", "CCC_2014B", "DDD_2013B", 
+        "DDD_2014B", "EEE_2014B", "FFF_2013B", "FFF_2014B", "GGG_2014B"
+      ],
+      "test": ["CCC_2014J"]
+    },
+    {
+      "fold": 4,
+      "test_module": "BBB_2013J",
+      "train": [
+        "BBB_2014J", "CCC_2014J", "DDD_2013J", "DDD_2014J", "EEE_2013J", 
+        "EEE_2014J", "FFF_2013J", "FFF_2014J", "GGG_2013J", "GGG_2014J"
+      ],
+      "validation": [
+        "AAA_2013J", "BBB_2013B", "BBB_2014B", "CCC_2014B", "DDD_2013B", 
+        "DDD_2014B", "EEE_2014B", "FFF_2013B", "FFF_2014B", "GGG_2014B"
+      ],
+      "test": ["BBB_2013J"]
+    }
+  ],
+  "metadata": {
+    "created_at": "2024-12-19",
+    "purpose": "Temporal leakage-free evaluation",
+    "evaluation_strategy": "Leave-One-Module-Out",
+    "temporal_constraint": "No future information leak",
+    "total_modules": 22,
+    "citation": "Hung et al. (2024). Temporal Leakage-Free Student Dropout Prediction"
+  }
+}

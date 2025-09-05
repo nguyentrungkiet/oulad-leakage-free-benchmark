@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "OULAD Leakage-Free Benchmark"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: Nguyen
+    given-names: Trung Kiet
+repository-code: https://github.com/nguyentrungkiet/oulad-leakage-free-benchmark
