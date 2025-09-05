@@ -42,7 +42,7 @@ These guarantees ensure realistic early warning system evaluation without future
 ## Artifacts (Zenodo – Restricted)
 
 Artifacts (CSV/figures/manifests) are hosted on Zenodo (Restricted, For academic verification only). 
-DOI: `<FILL-DOI-HERE>`. Use the checksums to verify integrity.
+DOI: `10.5281/zenodo.17054816`. Use the checksums to verify integrity.
 
 The artifacts include:
 - LOMO cross-validation predictions (CSV)
